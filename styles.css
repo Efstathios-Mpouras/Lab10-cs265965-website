@@ -29,13 +29,13 @@ header {
 
 #myAddress {
 font-style: normal;
-line-height: 1;
+line-height: 1.2;
 }
 
 #myAddress h2 {
 text-align: center;
 color: #EF8AFF;
-margin-bottom: 10px;
+margin-bottom: 13px;
 }
 
 /* Navigation */
@@ -63,7 +63,7 @@ color: #8F26BD;
 /* Main content */
 main {
 width: 600px;
-margin: 30px auto;
+margin: 20px auto;
 }
 
 /* Sections */
