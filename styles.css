@@ -35,7 +35,7 @@ line-height: 1.5;
 #myAddress h2 {
 text-align: center;
 color: #EF8AFF;
-margin-bottom: 20em;
+margin-bottom: 20px;
 }
 
 /* Navigation */
@@ -48,7 +48,7 @@ padding: 20pt;
 .main-navigation a {
 color: #27F5E7;
 text-decoration: underline;
-margin: 20px
+margin: 20px;
 font-weight: bold;
 }
 
@@ -58,7 +58,8 @@ color: #8F26BD;
 
 /* Main content */
 main {
-width: 30px;
+width: 300px;
+margin: 30px auto;
 }
 
 /* Sections */
