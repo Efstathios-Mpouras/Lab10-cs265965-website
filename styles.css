@@ -17,7 +17,7 @@ header {
 .profile-container {
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 15px;
 }
 
 #profile-photo {
@@ -35,18 +35,18 @@ line-height: 1;
 #myAddress h2 {
 text-align: center;
 color: #EF8AFF;
-margin-bottom: 5px;
+margin-bottom: 10px;
 }
 
 /* Navigation */
 .main-navigation {
 text-align: center;
 font-size: medium;
-padding: 20pt;
+padding: 25pt;
 }
 
 .main-navigation a {
-color: #27F5E7;
+color: #DD27F5;
 text-decoration: underline;
 margin: 20px;
 font-weight: bold;
@@ -56,19 +56,23 @@ font-weight: bold;
 color: #8F26BD;
 }
 
+.main-navigation a:visited {
+color: #8F26BD;
+}
+
 /* Main content */
 main {
-width: 300px;
+width: 600px;
 margin: 30px auto;
 }
 
 /* Sections */
 section {
-background-color: #121111;
+background-color: #1F1D1D;
 padding: 20pt;
 margin-bottom: 20pt;
 border-radius: 8px;
-border-left: 4px solid #3498db;
+border-left: 4px solid #0A0A0A;
 }
 
 /* Section headings */
