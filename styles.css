@@ -10,14 +10,14 @@ body {
 /* Header */
 header {
     background-color: #121111;
-    padding: 25px;
+    padding: 15px;
 }
 
 /* Personal information */
 .profile-container {
     display: flex;
     align-items: center;
-    gap: 25px;
+    gap: 10px;
 }
 
 #profile-photo {
@@ -35,7 +35,7 @@ line-height: 1.5;
 #myAddress h2 {
 text-align: center;
 color: #EF8AFF;
-margin-bottom: 20px;
+margin-bottom: 5	px;
 }
 
 /* Navigation */
