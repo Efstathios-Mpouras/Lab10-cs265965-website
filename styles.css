@@ -24,18 +24,18 @@ header {
     width: 156px;
     height: 156px;
     border-radius: 50%;
-    border: 3px solid #2c3e50;
+    border: 3px solid #160054;
 }
 
 #myAddress {
 font-style: normal;
-line-height: 1.5;
+line-height: 1;
 }
 
 #myAddress h2 {
 text-align: center;
 color: #EF8AFF;
-margin-bottom: 5	px;
+margin-bottom: 5px;
 }
 
 /* Navigation */
