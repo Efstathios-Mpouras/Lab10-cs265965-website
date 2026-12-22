@@ -52,11 +52,11 @@ margin: 20px;
 font-weight: bold;
 }
 
-.main-navigation a:hover {
+.main-navigation a:visited {
 color: #8F26BD;
 }
 
-.main-navigation a:visited {
+.main-navigation a:hover {
 color: #8F26BD;
 }
 
